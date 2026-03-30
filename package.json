@@ -1,7 +1,7 @@
 {
     "name": "expo-hardware-buttons",
-    "version": "1.0.0",
-    "description": "Expo native module for listening to hardware button events: iOS Camera Control button, volume buttons as shutter triggers.",
+    "version": "1.0.1",
+    "description": "Expo native module for listening to physical hardware button events on iOS: Camera Control button and volume buttons.",
     "main": "index.ts",
     "types": "index.ts",
     "repository": {
