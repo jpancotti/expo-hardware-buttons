@@ -1,22 +1,14 @@
 # expo-hardware-buttons
 
-An Expo native module that lets you use **physical hardware buttons** as shutter triggers in your iOS camera app.
+An Expo native module for listening to **physical hardware button** events on iOS.
 
 - **Camera Control button** — iPhone 16 and later (iOS 17.2+)
 - **Volume buttons** — all iOS devices
 
 ## Installation
 
-### From a private GitHub repo
-
 ```bash
-npm install github:jpancotti/expo-hardware-buttons
-```
-
-Or pin a specific commit/tag:
-
-```bash
-npm install github:jpancotti/expo-hardware-buttons#v1.0.0
+npm install expo-hardware-buttons
 ```
 
 Then rebuild your native project:
@@ -26,18 +18,6 @@ npx expo run:ios
 ```
 
 Expo autolinking will pick up the module automatically — no manual pod or config changes required.
-
-### From a local path (during development)
-
-In your app's `package.json`:
-
-```json
-{
-  "dependencies": {
-    "expo-hardware-buttons": "file:../path/to/expo-hardware-buttons"
-  }
-}
-```
 
 ### Requirements
 
