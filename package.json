@@ -1,0 +1,32 @@
+{
+    "name": "expo-hardware-buttons",
+    "version": "1.0.0",
+    "description": "Expo native module for listening to hardware button events: iOS Camera Control button, volume buttons as shutter triggers.",
+    "main": "index.ts",
+    "types": "index.ts",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/jpancotti/expo-hardware-buttons.git"
+    },
+    "license": "MIT",
+    "keywords": [
+        "expo",
+        "react-native",
+        "ios",
+        "camera-button",
+        "camera-control",
+        "volume-button",
+        "shutter",
+        "hardware"
+    ],
+    "peerDependencies": {
+        "expo": ">=52.0.0",
+        "react": ">=18.0.0",
+        "react-native": ">=0.76.0"
+    },
+    "devDependencies": {
+        "expo": "~55.0.8",
+        "react": "19.2.0",
+        "react-native": "0.83.2"
+    }
+}

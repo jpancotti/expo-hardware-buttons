@@ -1,0 +1,18 @@
+# Build artifacts
+node_modules/
+build/
+*.tsbuildinfo
+
+# iOS build artifacts
+ios/Pods/
+ios/build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo

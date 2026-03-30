@@ -1,0 +1,7 @@
+node_modules/
+build/
+*.tsbuildinfo
+android/.gradle/
+android/build/
+ios/Pods/
+.DS_Store
